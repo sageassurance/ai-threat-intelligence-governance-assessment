@@ -10,6 +10,7 @@ Employees access a retrieval-augmented support copilot through an identity-aware
 
 | Deliverable | What it contains |
 | --- | --- |
+| [Plain-language reader guide](reader-guide.md) | A walkthrough of the evidence, alerts and decisions for readers new to cybersecurity |
 | [Executive brief](executive-brief.md) | Decision request, accountable roles, approval gates and measures |
 | [CTI assessment](cti-report.md) | Findings, confidence, chronology, competing hypotheses and defensive response |
 | [Evidence and provenance](evidence/README.md) | Normalized telemetry, field definitions and limitations |
